@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://yumestream.in/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /config.php
+Disallow: /api.php
+
+# Disallow user-specific pages
+Disallow: /login.php
+Disallow: /signup.php
+Disallow: /logout.php
+Disallow: /profile.php
+Disallow: /a-z.php
+
+# Allow everything else
+Allow: /anime.php
+Allow: /watch.php
+Allow: /index.php
+Allow: /uploads/

@@ -1,0 +1,23 @@
+# admin/.htaccess
+DirectoryIndex index.php
+
+# Optional: Password protect admin area
+# AuthType Basic
+# AuthName "Admin Area"
+# AuthUserFile /home3/novadong/public_html/admin/.htpasswd
+# Require valid-user
+
+# Prevent directory listing
+Options -Indexes
+
+# Block search engines
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+
+# Add meta tag blocking
+<FilesMatch "\.(php|html)$">
+    <IfModule mod_headers.c>
+        Header set X-Robots-Tag "noindex, nofollow, noarchive"
+    </IfModule>
+</FilesMatch>
